@@ -4,3 +4,6 @@ dist
 .env
 uploads
 .DS_Store
+
+*.dump
+*.backup
